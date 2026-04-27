@@ -1,0 +1,51 @@
+# ─────────────────────────────────────────────────────────
+#  Sign Language Translator – Configuration
+#  KKR Gen AI Innovations | https://kkrgenaiinnovations.com/
+# ─────────────────────────────────────────────────────────
+
+# Camera settings
+camera:
+  index: 0              # 0 = default webcam, 1 = second camera
+  width: 640
+  height: 480
+
+# Region of interest (pixels)
+roi:
+  top: 100
+  bottom: 400
+  left: 100
+  right: 400
+
+# Image processing
+image:
+  size: 64              # model input: 64x64 grayscale pixels
+  threshold_block: 11
+  threshold_c: 2
+
+# Model / inference
+model:
+  path: "models/best_model.keras"
+  confidence_threshold: 0.70   # predictions below this are ignored
+  repeat_threshold: 20         # frames to hold same sign before adding to sentence
+
+# Training
+training:
+  epochs: 30
+  batch_size: 32
+  learning_rate: 0.001
+  dropout_rate: 0.4
+  validation_split: 0.2
+  augmentation: true
+
+# Data collection
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  samples_per_sign: 200
+  countdown_seconds: 2
+
+# Branding
+branding:
+  name: "KKR Gen AI Innovations"
+  website: "https://kkrgenaiinnovations.com/"
+  tagline: "Empowering Tomorrow"

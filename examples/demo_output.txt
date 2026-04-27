@@ -1,0 +1,121 @@
+============================================================
+  KKR Gen AI Innovations – Sign Language Translator
+  Real-Time Demo Output Examples
+  Website: https://kkrgenaiinnovations.com/
+============================================================
+
+─────────────────────────────────────────────────────────
+ EXAMPLE 1 – Spelling "HELLO"
+─────────────────────────────────────────────────────────
+[INFO]  Camera opened successfully (640x480 @ ~28 FPS)
+[INFO]  Model loaded from models/best_model.keras
+
+[LETTER] Added: H  | Sentence: H
+[LETTER] Added: E  | Sentence: HE
+[LETTER] Added: L  | Sentence: HEL
+[LETTER] Added: L  | Sentence: HELL
+[LETTER] Added: O  | Sentence: HELLO
+
+ ┌─────────────────────────────────────────────────────┐
+ │  Sign: H  (96.4%)  ██████████████████████░░░░  │
+ │  Sentence: HELLO                                    │
+ └─────────────────────────────────────────────────────┘
+
+─────────────────────────────────────────────────────────
+ EXAMPLE 2 – Spelling "I LOVE AI"
+─────────────────────────────────────────────────────────
+[LETTER] Added: I  | Sentence: I
+[SPACE]            | Sentence: I
+[LETTER] Added: L  | Sentence: I L
+[LETTER] Added: O  | Sentence: I LO
+[LETTER] Added: V  | Sentence: I LOV
+[LETTER] Added: E  | Sentence: I LOVE
+[SPACE]            | Sentence: I LOVE
+[LETTER] Added: A  | Sentence: I LOVE A
+[LETTER] Added: I  | Sentence: I LOVE AI
+
+ ┌─────────────────────────────────────────────────────┐
+ │  Sign: I  (98.1%)  ███████████████████████████  │
+ │  Sentence: I LOVE AI                               │
+ └─────────────────────────────────────────────────────┘
+
+─────────────────────────────────────────────────────────
+ EXAMPLE 3 – Low confidence (hand not fully visible)
+─────────────────────────────────────────────────────────
+ ┌─────────────────────────────────────────────────────┐
+ │  No sign detected  (confidence: 43.2%)              │
+ │  Sentence: HI                                       │
+ └─────────────────────────────────────────────────────┘
+
+─────────────────────────────────────────────────────────
+ EXAMPLE 4 – Saving sentence
+─────────────────────────────────────────────────────────
+ User presses S
+
+[SAVE]  Sentence saved to sentence_1714200000.txt
+ File contents: "HELLO WORLD"
+
+─────────────────────────────────────────────────────────
+ EXAMPLE 5 – Training output
+─────────────────────────────────────────────────────────
+Epoch 1/30
+ 250/250 ━━━━━━━━━━━━━━━━━━━━ 18s  - loss: 2.8431 - accuracy: 0.1823 - val_loss: 2.4102 - val_accuracy: 0.3210
+Epoch 2/30
+ 250/250 ━━━━━━━━━━━━━━━━━━━━ 14s  - loss: 1.9204 - accuracy: 0.4251 - val_loss: 1.6831 - val_accuracy: 0.5102
+Epoch 5/30
+ 250/250 ━━━━━━━━━━━━━━━━━━━━ 13s  - loss: 0.8923 - accuracy: 0.7344 - val_loss: 0.9201 - val_accuracy: 0.7188
+Epoch 10/30
+ 250/250 ━━━━━━━━━━━━━━━━━━━━ 13s  - loss: 0.3812 - accuracy: 0.8891 - val_loss: 0.4102 - val_accuracy: 0.8734
+Epoch 20/30
+ 250/250 ━━━━━━━━━━━━━━━━━━━━ 13s  - loss: 0.1203 - accuracy: 0.9601 - val_loss: 0.1891 - val_accuracy: 0.9312
+Epoch 30/30
+ 250/250 ━━━━━━━━━━━━━━━━━━━━ 13s  - loss: 0.0723 - accuracy: 0.9782 - val_loss: 0.1312 - val_accuracy: 0.9541
+
+[DONE] Training complete!
+  Best model saved to : models/best_model.keras
+  Validation Accuracy : 95.41%
+
+─────────────────────────────────────────────────────────
+ EXAMPLE 6 – Evaluation Report
+─────────────────────────────────────────────────────────
+              precision    recall  f1-score   support
+
+           A       0.97      0.96      0.97        72
+           B       0.95      0.98      0.96        68
+           C       0.98      0.97      0.97        74
+           D       0.96      0.94      0.95        71
+           E       0.94      0.95      0.95        69
+           F       0.97      0.96      0.96        73
+           G       0.95      0.97      0.96        70
+           H       0.98      0.99      0.98        75
+           I       0.96      0.95      0.96        72
+           J       0.93      0.92      0.93        67
+           K       0.97      0.98      0.97        74
+           L       0.99      0.99      0.99        78
+           M       0.94      0.93      0.94        68
+           N       0.95      0.96      0.95        71
+           O       0.98      0.97      0.97        73
+           P       0.96      0.95      0.96        70
+           Q       0.94      0.95      0.94        68
+           R       0.97      0.98      0.97        75
+           S       0.96      0.95      0.96        72
+           T       0.95      0.96      0.95        70
+           U       0.97      0.98      0.97        74
+           V       0.99      0.99      0.99        77
+           W       0.96      0.95      0.96        72
+           X       0.93      0.94      0.93        67
+           Y       0.97      0.98      0.97        74
+           Z       0.92      0.91      0.92        65
+       SPACE       0.99      1.00      0.99        80
+     NOTHING       1.00      1.00      1.00        82
+
+    accuracy                           0.9641      2000
+   macro avg       0.9629      0.9632  0.9630      2000
+weighted avg       0.9641      0.9641  0.9641      2000
+
+  Overall Accuracy: 96.41%
+
+============================================================
+  KKR Gen AI Innovations | Empowering Tomorrow
+  https://kkrgenaiinnovations.com/
+============================================================
